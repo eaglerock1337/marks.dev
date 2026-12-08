@@ -2,6 +2,7 @@
 
 Some thoughts on computers in general in an ever-shifting digital world.
 
+<!-- markdownlint-disable MD033 -->
 *"Nagging Software? I heard that! Come back here and dust my screen!"* <sub>~ Karen, *Spongebob Squarepants*</sub>
 
 ## computers today
@@ -29,7 +30,7 @@ The early form of the Internet that survived the 90s and the early 2000s was a u
 <!-- markdownlint-disable MD033 -->
 <div style="text-align: center;">
 
-[!["A picture of the classic, ubiquitous 90's computer desk."](../_media/90s-computer-desk.jpg "This was the rich family version of the 90s computer desk, but pretty much every house I can remember had some form of this when I was growing up. :size=80%")<br>*Our Lady of blessed computation, don't fail me now!.*](https://www.youtube.com/watch?v=KXfUcY5r3aU)
+[!["A picture of the classic, ubiquitous 90's computer desk."](../_media/90s-computer-desk.jpg "This was the rich family version of the 90s computer desk, but pretty much every house I can remember had some form of this when I was growing up.")<br>*Our Lady of blessed computation, don't fail me now!*](https://www.youtube.com/watch?v=KXfUcY5r3aU)
 </div>
 
 So yeah, right from the get-go, you didn't just "go on the Internet," you had to decide it was time to use the computer, and you had to go to the area in your house devoted to the computer. Since most Internet connections in the 90s were [dial-up connections](https://en.wikipedia.org/wiki/Dial-up_Internet_access), that also meant taking over the telephone for as long as you were connected, much to the chagrin of your family members who wanted to use the telephone for telephone things.
@@ -56,5 +57,22 @@ Compare this experience with today's Internet: if you're not actively getting pu
 
 As far as today's Internet goes, it's not nearly what it once was. Besides the fact that [most of what you see on social media is AI-generated](https://www.forbes.com/sites/bernardmarr/2025/03/10/15-mind-blowing-ai-statistics-everyone-must-know-about-now/), apps, websites, and everything in between are getting [enshittified](https://en.wikipedia.org/wiki/Enshittification) faster than ever. This isn't just driven by corporations who try to squeeze every bit of value out of their customers, it's also helped along by AI-assisted coding hurting the platforms we rely on, [even the AI platforms themselves](https://www.theregister.com/software/2026/04/13/claude-is-getting-worse-according-to-claude/5219923).
 
-
 Needless to say, there's plenty of argument to be made as to why Millennials will be the last generation that understands computers on the level that we do: there's no real incentive for anyone else to try or even care. Even if you are the kind of person who likes computers. Even the lucrative software engineering roles are under threat from companies claiming that AI will remove the need for software engineers in the future.
+
+### why bother?
+
+As you're reading this, you're probably thinking, "If the Internet of old is truly gone, what's the point of learning all this crap in the first place?" Sure, maybe it makes sense back in the 80s or 90s where it was a very different place, but as of today, computers are just annoying appliances for corporations to show me ads!
+
+You're half correct: Yes, the [Dead Internet Theory](https://en.wikipedia.org/wiki/Dead_Internet_theory) holds credence to it, as more than half of the world's Internet traffic today is now done by bots, either LLMs or deterministic software. Microsoft Windows, on top of all of the spying it does on its users (which it also sells to third parties) under the veil of ["telepathy"](https://dellenny.com/telemetry-in-windows-11-what-it-is-and-why-it-matters-for-your-pc/) is not enough, as it is now looking into how to [use your computer's spare GPU cycles to train its LLM models](https://www.techradar.com/computing/gpu/microsoft-patent-points-to-a-future-where-your-spare-gpu-resources-could-be-used-to-train-ai-but-windows-11-users-would-need-a-lot-of-convincing). Chromebooks are even worse, as Google is even worse at this, considering its entire business model (at least before the age of LLMs) has been the collection and sale of its user data and ads. MacOS is probably the least offensive of the major OSes, but even that is only convenient when you are in Apple's walled garden of [opinionated design](https://www.macstories.net/links/opinionated-design-early-reactions-to-apples-liquid-glass-design-language/), and you're basically [SOL and JWF](https://www.youtube.com/watch?v=3ZWA_cw9tss&t=206s). And cell phones? Forget it. Apple's iOS is significantly worse than Android and MacOS in the opinionated design realm, and Android is [starting to act like iOS as well](https://www.ctol.digital/news/android-open-source-google-development-lockdown/).
+
+In short, it used to be that you would buy a device that you could use as you please for your own needs, but now, people are used to buying appliances that corporations curate to fulfill their own needs (basically, earning money).
+
+## enter linux
+
+<!-- markdownlint-disable MD033 -->
+<div style="text-align: center;">
+
+[!["A picture of a giant Tux, the Linux mascot, towering over Microsoft's Redmond campus with a caption, 'Good evening Mr. Gates, I'll be your server today!'"](../_media/penguin-computing.webp "If you're tired of today's AI slop, here's a Linux advertisement from 1999 that I used as a wallpaper in high school.")<br>*I remember when this image was new, and this image is as old as Google. I feel old.*
+</div>
+
+Cow goes moo.
