@@ -72,7 +72,7 @@ In short, it used to be that you would buy a device that you could use as you pl
 <!-- markdownlint-disable MD033 -->
 <div style="text-align: center;">
 
-[!["A picture of a giant Tux, the Linux mascot, towering over Microsoft's Redmond campus with a caption, 'Good evening Mr. Gates, I'll be your server today!'"](../_media/penguin-computing.webp "If you're tired of today's AI slop, here's a Linux advertisement from 1999 that I used as a wallpaper in high school.")<br>*I remember when this image was new, and this image is as old as Google. I feel old.*
+!["A picture of a giant Tux, the Linux mascot, towering over Microsoft's Redmond campus with a caption, 'Good evening Mr. Gates, I'll be your server today!'"](../_media/penguin-computing.webp "If you're tired of today's AI slop, here's a Linux advertisement from 1999 that I used as a wallpaper in high school.")<br>*I remember when this image was new, and it predates Google. I feel old.*
 </div>
 
 Cow goes moo.
