@@ -11,7 +11,7 @@ More to come later.
 ## development
 
 ```bash
-2npm i docsify-cli -g
+npm i docsify-cli -g
 docsify serve site
 ```
 
@@ -19,5 +19,5 @@ This allows local preview and live editing of the site.
 
 ## credits
 
-- Documentation-as-code courtesy of [Docsify](https://doc1sify.js.org).
+- Documentation-as-code courtesy of [Docsify](https://docsify.js.org).
 - Icon courtesy of [Online Web Fonts](https://www.onlinewebfonts.com/icon/462515).
